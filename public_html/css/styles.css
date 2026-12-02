@@ -1,0 +1,176 @@
+/* =========================================================
+   Dr. Tech CR - Capa de presentación
+   Estilos globales (complementan Bootstrap 5.3)
+   Paleta y tipografía según DN01 Documento de Arquitectura 4.5.2
+   ========================================================= */
+
+/* ---------- Tipografía Inter (incluida en /fonts) ---------- */
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-Regular.otf") format("opentype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-Medium.otf") format("opentype"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-SemiBold.otf") format("opentype"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-Bold.otf") format("opentype"); font-weight: 700; font-display: swap; }
+
+/* ---------- Paleta ---------- */
+:root {
+  --dt-azul: #2933F2;
+  --dt-azul-oscuro: #1E34B0;
+  --dt-violeta: #5E0FA6;
+  --dt-marino: #021426;
+  --dt-blanco: #FFFFFF;
+  --dt-fondo: #F5F7FC;
+  --dt-borde: #E3E7F0;
+  --dt-texto-sec: #5B6478;
+  --dt-azul-suave: #E8EAFE;
+  --dt-violeta-suave: #F1E7FB;
+  --dt-degradado: linear-gradient(90deg, var(--dt-marino), var(--dt-violeta));
+  --dt-degradado-btn: linear-gradient(90deg, var(--dt-azul), var(--dt-violeta));
+
+  --bs-body-font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --bs-body-font-size: 1rem;
+  --bs-body-color: var(--dt-marino);
+  --bs-body-bg: var(--dt-fondo);
+  --bs-primary: #2933F2;
+  --bs-primary-rgb: 41, 51, 242;
+  --bs-link-color: #2933F2;
+  --bs-link-color-rgb: 41, 51, 242;
+  --bs-link-hover-color: #1E34B0;
+  --bs-link-hover-color-rgb: 30, 52, 176;
+  --bs-border-color: #E3E7F0;
+  --bs-secondary-color: #5B6478;
+  --bs-primary-bg-subtle: #E8EAFE;
+  --bs-primary-text-emphasis: #1E34B0;
+  --bs-heading-color: var(--dt-marino);
+}
+
+/* ---------- Tipografía (DN01 4.5.2) ---------- */
+h1, .h1 { font-size: 2rem; font-weight: 700; }      /* Títulos primarios 32px / 700 */
+h2, .h2 { font-size: 1.5rem; font-weight: 600; }    /* Títulos secundarios 24px / 600 */
+h3, .h3 { font-size: 1.25rem; font-weight: 600; }
+h4, .h4, h5, .h5 { font-weight: 600; }
+a { font-weight: 500; }                             /* Acentos y enlaces 500 subrayado */
+.text-secondary { color: var(--dt-texto-sec) !important; }
+.small-label { font-size: .75rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+
+/* ---------- Botones ---------- */
+.btn { font-weight: 600; border-radius: .5rem; }
+.btn-primary {
+  --bs-btn-bg: var(--dt-azul); --bs-btn-border-color: var(--dt-azul);
+  --bs-btn-hover-bg: var(--dt-azul-oscuro); --bs-btn-hover-border-color: var(--dt-azul-oscuro);
+  --bs-btn-active-bg: var(--dt-azul-oscuro); --bs-btn-active-border-color: var(--dt-azul-oscuro);
+  --bs-btn-disabled-bg: var(--dt-azul); --bs-btn-disabled-border-color: var(--dt-azul);
+}
+.btn-outline-primary {
+  --bs-btn-color: var(--dt-azul); --bs-btn-border-color: var(--dt-azul);
+  --bs-btn-hover-bg: var(--dt-azul); --bs-btn-hover-border-color: var(--dt-azul);
+  --bs-btn-active-bg: var(--dt-azul-oscuro); --bs-btn-active-border-color: var(--dt-azul-oscuro);
+}
+.btn-dark { --bs-btn-bg: var(--dt-marino); --bs-btn-border-color: var(--dt-marino); }
+.btn-violeta { background: var(--dt-violeta); border-color: var(--dt-violeta); color: #fff; }
+.btn-violeta:hover { background: #4b0c86; color: #fff; }
+.form-control, .form-select { border-radius: .5rem; padding: .6rem .85rem; }
+.form-control:focus, .form-select:focus { border-color: var(--dt-azul); box-shadow: 0 0 0 .2rem rgba(41,51,242,.15); }
+.form-check-input:checked { background-color: var(--dt-azul); border-color: var(--dt-azul); }
+.form-label { font-weight: 500; font-size: .9rem; }
+
+/* ---------- Utilidades de marca ---------- */
+.bg-degradado { background: var(--dt-degradado); }
+.bg-marino { background: var(--dt-marino); }
+.bg-azul-suave { background: var(--dt-azul-suave); }
+.bg-violeta-suave { background: var(--dt-violeta-suave); }
+.text-azul { color: var(--dt-azul-oscuro); }
+.text-violeta { color: var(--dt-violeta); }
+.text-claro { color: #C9D1E6; }
+.badge { font-weight: 600; }
+.badge.bg-violet-subtle { background: var(--dt-violeta-suave); color: var(--dt-violeta); }
+
+/* ---------- Tarjetas ---------- */
+.card { border-color: var(--dt-borde); border-radius: .75rem; }
+.card-hover { transition: box-shadow .15s, transform .15s; }
+.card-hover:hover { box-shadow: 0 8px 24px rgba(2,20,38,.08); transform: translateY(-2px); }
+.icono-servicio { width: 48px; height: 48px; border-radius: .75rem; background: var(--dt-azul-suave); color: var(--dt-azul); display: flex; align-items: center; justify-content: center; font-size: 1.4rem; }
+
+/* Marcador de imagen (las fotos reales se agregan en la integración) */
+.img-ph { background: linear-gradient(90deg, var(--dt-azul-suave), var(--dt-violeta-suave)); color: var(--dt-azul-oscuro); display: flex; align-items: center; justify-content: center; flex-direction: column; gap: .25rem; border-radius: .75rem; font-size: .8rem; font-weight: 500; text-align: center; }
+a:has(> .img-ph) { text-decoration: none; display: block; }
+.img-ph i { font-size: 2rem; opacity: .7; }
+
+/* ---------- Logo ---------- */
+.logo { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; font-weight: 700; font-size: 1.2rem; color: var(--dt-marino); }
+.logo-icono { width: 40px; height: 40px; border-radius: .6rem; background: var(--dt-degradado-btn); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 1rem; font-weight: 700; }
+.logo.claro { color: #fff; }
+
+/* ---------- Navegación pública ---------- */
+.navbar-publica { background: #fff; border-bottom: 1px solid var(--dt-borde); }
+.navbar-publica .nav-link { color: var(--dt-marino); font-weight: 500; font-size: .95rem; }
+.navbar-publica .nav-link.active, .navbar-publica .nav-link:hover { color: var(--dt-azul); }
+
+.hero { background: var(--dt-degradado); color: #fff; --bs-heading-color: #fff; }
+.hero h1, .auth-panel h1 { color: #fff; }
+.hero h1 { font-size: 3rem; line-height: 1.15; }
+@media (max-width: 767.98px) { .hero h1 { font-size: 2rem; } }
+
+/* ---------- Footer ---------- */
+.footer { background: var(--dt-marino); color: #A9B4CC; }
+.footer h6 { color: #fff; font-weight: 600; }
+.footer a { color: #A9B4CC; text-decoration: none; font-weight: 400; }
+.footer a:hover { color: #fff; }
+
+/* ---------- Chatbot ---------- */
+.chat-fab { position: fixed; right: 24px; bottom: 24px; z-index: 1040; background: var(--dt-degradado-btn); color: #fff; border: 0; border-radius: 999px; padding: .8rem 1.2rem; font-weight: 600; box-shadow: 0 8px 24px rgba(2,20,38,.2); }
+.chat-fab:hover { color: #fff; filter: brightness(1.08); }
+.chat-header { background: var(--dt-degradado-btn); color: #fff; }
+.msg { max-width: 85%; padding: .7rem 1rem; border-radius: 1rem; font-size: .9rem; }
+.msg-bot { background: var(--dt-fondo); }
+.msg-yo { background: var(--dt-azul); color: #fff; margin-left: auto; }
+
+/* ---------- Pasos / línea de tiempo ---------- */
+.paso { width: 32px; height: 32px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: .85rem; border: 1px solid var(--dt-borde); background: #fff; color: var(--dt-texto-sec); flex-shrink: 0; }
+.paso.activo { background: var(--dt-azul); border-color: var(--dt-azul); color: #fff; }
+.paso.hecho { background: #15803D; border-color: #15803D; color: #fff; }
+.timeline-item { display: flex; gap: .85rem; align-items: flex-start; }
+.timeline-item .paso { width: 26px; height: 26px; font-size: .75rem; }
+
+.opcion-pago { border: 1px solid var(--dt-borde); border-radius: .75rem; padding: 1rem 1.25rem; cursor: pointer; }
+.opcion-pago:has(input:checked) { border: 2px solid var(--dt-azul); background: var(--dt-azul-suave); }
+
+.zona-carga { border: 1.5px dashed var(--dt-azul); background: var(--dt-azul-suave); border-radius: .75rem; padding: 1.5rem; text-align: center; color: var(--dt-azul-oscuro); }
+
+/* ---------- Autenticación ---------- */
+.auth-panel { background: var(--dt-degradado); color: #fff; min-height: 100vh; }
+
+/* ---------- Área administrativa ---------- */
+.admin-sidebar { background-color: var(--dt-marino) !important; width: 260px; min-height: 100vh; --bs-offcanvas-bg: var(--dt-marino); }
+.admin-sidebar .nav-link { color: #C9D1E6; font-weight: 500; font-size: .92rem; border-radius: .5rem; padding: .55rem .85rem; display: flex; align-items: center; gap: .6rem; }
+.admin-sidebar .nav-link:hover { background: rgba(255,255,255,.06); color: #fff; }
+.admin-sidebar .nav-link.active { background: var(--dt-azul); color: #fff; }
+.admin-sidebar .seccion { color: #7D89A3; font-size: .7rem; font-weight: 600; letter-spacing: .06em; padding: 1rem .85rem .35rem; }
+.offcanvas-lg.admin-sidebar .offcanvas-body { flex-direction: column; }
+.admin-topbar { background: #fff; border-bottom: 1px solid var(--dt-borde); }
+.avatar { width: 36px; height: 36px; border-radius: 50%; background: var(--dt-violeta-suave); color: var(--dt-violeta); font-weight: 700; font-size: .8rem; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.avatar-lg { width: 48px; height: 48px; font-size: 1rem; }
+.kpi-valor { font-size: 1.75rem; font-weight: 700; }
+
+/* Tablas */
+.table { --bs-table-bg: #fff; margin-bottom: 0; }
+.table thead th { background: var(--dt-fondo); color: var(--dt-texto-sec); font-size: .8rem; font-weight: 600; white-space: nowrap; }
+.table td { font-size: .9rem; }
+.tabla-card { border: 1px solid var(--dt-borde); border-radius: .75rem; overflow: hidden; background: #fff; }
+
+/* Tablero de reparaciones */
+.kanban { display: grid; grid-template-columns: repeat(5, minmax(200px, 1fr)); gap: .75rem; overflow-x: auto; }
+.kanban-col { background: #EBEEF6; border-radius: .75rem; padding: .75rem; }
+.kanban-card { background: #fff; border: 1px solid var(--dt-borde); border-radius: .6rem; padding: .75rem; display: block; color: inherit; text-decoration: none; margin-top: .6rem; }
+.kanban-card:hover { border-color: var(--dt-azul); }
+
+/* Gráfico de barras simple (solo visual) */
+.grafico { display: flex; align-items: flex-end; justify-content: space-between; gap: .75rem; height: 180px; }
+.grafico .barra { flex: 1; background: var(--dt-azul-suave); border-radius: .4rem .4rem 0 0; }
+.grafico .barra.hoy { background: var(--dt-degradado-btn); }
+
+.franja-horario .btn-check:checked + .btn { background: var(--dt-azul-suave); border-color: var(--dt-azul); color: var(--dt-azul); }
+
+/* Componentes de Bootstrap con el color de la marca */
+.nav-pills { --bs-nav-pills-link-active-bg: var(--dt-azul); --bs-nav-link-color: var(--dt-azul); --bs-nav-link-hover-color: var(--dt-azul-oscuro); }
+.list-group { --bs-list-group-active-bg: var(--dt-azul); --bs-list-group-active-border-color: var(--dt-azul); }
+.pagination { --bs-pagination-active-bg: var(--dt-azul); --bs-pagination-active-border-color: var(--dt-azul); --bs-pagination-color: var(--dt-azul); }
+.dropdown-menu { --bs-dropdown-link-active-bg: var(--dt-azul); }
