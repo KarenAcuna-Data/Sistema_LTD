@@ -1,0 +1,6 @@
+# Configuración local de NetBeans (cada integrante tiene la suya)
+nbproject/private/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
