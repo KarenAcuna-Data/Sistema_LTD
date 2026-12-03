@@ -1,0 +1,74 @@
+<!--
+    Dr. Tech CR - Capa de presentación
+    Pantalla: Compra confirmada
+    Requerimientos: PAG-03, CV-04
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Compra confirmada | Dr. Tech CR</title>
+    <!-- Bootstrap 5.3 y Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Estilos de Dr. Tech CR -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+<nav class="navbar navbar-expand-lg navbar-publica sticky-top py-2">
+    <div class="container-xl">
+        <a class="logo" href="../index.html"><span class="logo-icono">DT</span>Dr. Tech CR</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+            <ul class="navbar-nav mx-auto gap-lg-2"><li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li><li class="nav-item"><a class="nav-link" href="../producto/catalogo.html">Catálogo</a></li><li class="nav-item"><a class="nav-link" href="../info/servicios.html">Servicios</a></li><li class="nav-item"><a class="nav-link" href="../reparacion/consulta.html">Consultar reparación</a></li><li class="nav-item"><a class="nav-link" href="../info/blog.html">Blog</a></li><li class="nav-item"><a class="nav-link" href="../info/nosotros.html">Sobre nosotros</a></li></ul>
+            <div class="d-flex gap-2 align-items-center py-2 py-lg-0">
+                <a class="btn btn-link btn-sm text-decoration-none" href="../venta/carrito.html"><i class="bi bi-cart3"></i> Carrito <span class="badge bg-primary rounded-pill">2</span></a>
+                <a class="btn btn-outline-primary btn-sm" href="../auth/login.html"><i class="bi bi-person"></i> Iniciar sesión</a>
+            </div>
+        </div>
+    </div>
+</nav>
+<main class="flex-grow-1">
+<div class="container-xl py-5"><div class="mx-auto" style="max-width:680px"><div class="card shadow-sm"><div class="card-body p-4 p-lg-5"><div class="text-center">
+<div class="mx-auto mb-3 rounded-circle bg-success-subtle text-success d-flex align-items-center justify-content-center" style="width:72px;height:72px"><i class="bi bi-check-lg fs-1"></i></div>
+<h1>¡Compra confirmada!</h1><p class="text-secondary">Pago aprobado por TiloPay. Enviamos el recibo digital a maria@correo.com.</p><span class="badge rounded-pill bg-primary-subtle text-primary-emphasis">Pedido DT-2026-00184 · 01/12/2026 10:42 a.m.</span></div>
+<div class="my-4"><div class="tabla-card"><div class="table-responsive"><table class="table align-middle"><thead><tr><th scope="col">Producto</th><th scope="col">Cant.</th><th scope="col">Precio</th></tr></thead><tbody><tr><td>Audífonos inalámbricos Pro</td><td>1</td><td>₡34 500</td></tr><tr><td>Cargador USB-C 25W</td><td>2</td><td>₡25 800</td></tr><tr><td>Protector de pantalla templado</td><td>1</td><td>₡5 500</td></tr></tbody></table></div></div></div>
+<div class="d-grid gap-2 mb-4"><div class="d-flex justify-content-between fw-bold fs-5 "><span>Total pagado</span><span>₡65 800</span></div><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Método</span><span class="fw-medium text-end">Tarjeta •••• 4821 (TiloPay)</span></div><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Entrega</span><span class="fw-medium text-end">Retiro en tienda – Heredia</span></div></div>
+<div class="d-flex flex-wrap gap-2"><a href="../admin/venta/recibo.html" class="btn btn-primary flex-grow-1"><i class="bi bi-download"></i> Descargar recibo (PDF)</a><a href="../index.html" class="btn btn-outline-primary flex-grow-1">Volver al inicio</a></div></div></div></div></div>
+</main>
+<footer class="footer pt-5 pb-4 mt-auto">
+    <div class="container-xl">
+        <div class="row g-4">
+            <div class="col-lg-4"><a class="logo claro" href="../index.html"><span class="logo-icono">DT</span>Dr. Tech CR</a><p class="small mt-3 mb-0">Venta de electrónicos, reparación de celulares y equipos, y seguridad electrónica en Heredia, Costa Rica.</p></div>
+            <div class="col-6 col-lg-3"><h6>Contacto</h6><ul class="list-unstyled small d-grid gap-2 mb-0"><li><i class="bi bi-geo-alt"></i> Heredia, Costa Rica</li><li><i class="bi bi-whatsapp"></i> +506 8888-0000</li><li><i class="bi bi-envelope"></i> info@drtechcr.com</li></ul></div>
+            <div class="col-6 col-lg-3"><h6>Horario</h6><ul class="list-unstyled small d-grid gap-2 mb-0"><li>Lunes a viernes: 9:00 a.m. – 7:00 p.m.</li><li>Sábado: 9:00 a.m. – 5:00 p.m.</li><li>Domingo: cerrado</li></ul></div>
+            <div class="col-lg-2"><h6>Enlaces</h6><ul class="list-unstyled small d-grid gap-2 mb-0"><li><a href="../producto/catalogo.html">Catálogo</a></li><li><a href="../info/servicios.html">Servicios</a></li><li><a href="../reparacion/consulta.html">Consultar reparación</a></li><li><a href="../info/nosotros.html">Política de privacidad (Ley N.º 8968)</a></li></ul></div>
+        </div>
+        <hr class="border-secondary my-4">
+        <p class="small mb-0">© 2026 Dr. Tech CR · drtechcr.com · Montos en colones (₡) · Hora de Costa Rica</p>
+    </div>
+</footer>
+<!-- Chatbot con IA (CHAT-01 a CHAT-05) -->
+<button class="chat-fab" type="button" data-bs-toggle="offcanvas" data-bs-target="#chatbot" aria-controls="chatbot"><i class="bi bi-chat-dots-fill"></i> <span class="d-none d-sm-inline">¿Necesita ayuda? Chatee con nosotros</span></button>
+<div class="offcanvas offcanvas-end" tabindex="-1" id="chatbot" aria-labelledby="chatbotTitulo" style="--bs-offcanvas-width: 420px;">
+    <div class="offcanvas-header chat-header">
+        <div><h5 class="offcanvas-title mb-0" id="chatbotTitulo"><i class="bi bi-robot"></i> Asistente Dr. Tech CR</h5><small class="opacity-75">Responde sobre productos, servicios, precios y horarios</small></div>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column gap-3">
+        <div class="msg msg-bot">¡Hola! Soy el asistente virtual de Dr. Tech CR. ¿En qué le puedo ayudar?</div>
+        <div class="msg msg-yo">¿Cuánto cuesta cambiar la pantalla de un Samsung A54?</div>
+        <div class="msg msg-bot">El cambio de pantalla para celulares tiene un precio base desde ₡25 000 y toma entre 24 y 48 horas. El costo final se confirma tras el diagnóstico. ¿Desea <a href="../reparacion/solicitud.html">solicitar la reparación</a>?</div>
+        <div class="msg msg-yo">¿Venden consolas de videojuegos?</div>
+        <div class="msg msg-bot">No tengo información sobre ese producto en nuestro catálogo, así que prefiero no darle un dato incorrecto. Le recomiendo contactar a un empleado por WhatsApp al +506 8888-0000.</div>
+        <div class="d-flex flex-wrap gap-2"><button class="btn btn-sm btn-outline-primary">Horarios</button><button class="btn btn-sm btn-outline-primary">Ubicación</button><button class="btn btn-sm btn-outline-primary">Estado de mi reparación</button></div>
+        <div class="input-group mt-auto">
+            <input type="text" class="form-control" placeholder="Escriba su pregunta…" aria-label="Pregunta para el asistente">
+            <button class="btn btn-primary" type="button" aria-label="Enviar"><i class="bi bi-send"></i></button>
+        </div>
+    </div>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
