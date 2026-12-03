@@ -1,0 +1,79 @@
+<!--
+    Dr. Tech CR - Capa de presentación
+    Pantalla: Detalle de reparación
+    Requerimientos: REP-03, REP-04, REP-05, REP-06
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Detalle de reparación | Dr. Tech CR</title>
+    <!-- Bootstrap 5.3 y Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Estilos de Dr. Tech CR -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+<nav class="navbar navbar-expand-lg navbar-publica sticky-top py-2">
+    <div class="container-xl">
+        <a class="logo" href="../index.html"><span class="logo-icono">DT</span>Dr. Tech CR</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+            <ul class="navbar-nav mx-auto gap-lg-2"><li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li><li class="nav-item"><a class="nav-link" href="../producto/catalogo.html">Catálogo</a></li><li class="nav-item"><a class="nav-link" href="../info/servicios.html">Servicios</a></li><li class="nav-item"><a class="nav-link" href="../reparacion/consulta.html">Consultar reparación</a></li><li class="nav-item"><a class="nav-link" href="../info/blog.html">Blog</a></li><li class="nav-item"><a class="nav-link" href="../info/nosotros.html">Sobre nosotros</a></li></ul>
+            <div class="d-flex gap-2 align-items-center py-2 py-lg-0">
+                <a class="btn btn-link btn-sm text-decoration-none" href="../venta/carrito.html"><i class="bi bi-cart3"></i> Carrito <span class="badge bg-primary rounded-pill">2</span></a>
+                <div class="dropdown"><button class="btn btn-outline-primary btn-sm dropdown-toggle" data-bs-toggle="dropdown"><i class="bi bi-person-circle"></i> María</button>
+<ul class="dropdown-menu dropdown-menu-end"><li><a class="dropdown-item" href="../cliente/perfil.html">Mi perfil</a></li><li><a class="dropdown-item" href="../cliente/historial.html">Historial</a></li><li><a class="dropdown-item" href="../reparacion/solicitud.html">Solicitar reparación</a></li><li><hr class="dropdown-divider"></li><li><a class="dropdown-item text-danger" href="../index.html">Cerrar sesión</a></li></ul></div>
+            </div>
+        </div>
+    </div>
+</nav>
+<main class="flex-grow-1">
+<div class="container-xl py-4 py-lg-5"><div class="row g-4"><aside class="col-lg-3"><div class="card"><div class="card-body p-3">
+<div class="d-flex align-items-center gap-3 mb-3"><span class="avatar avatar-lg">MR</span><div><div class="fw-semibold">María Rodríguez</div><div class="small text-secondary">Cliente</div></div></div>
+<div class="list-group list-group-flush"><a class="list-group-item list-group-item-action d-flex gap-2" href="../cliente/perfil.html"><i class="bi bi-person"></i>Mi perfil</a><a class="list-group-item list-group-item-action d-flex gap-2" href="../cliente/historial.html"><i class="bi bi-clock-history"></i>Historial</a><a class="list-group-item list-group-item-action d-flex gap-2" href="../reparacion/solicitud.html"><i class="bi bi-tools"></i>Solicitar reparación</a><a class="list-group-item list-group-item-action d-flex gap-2 active" href="../reparacion/detalle.html"><i class="bi bi-wrench-adjustable"></i>Mis reparaciones</a><a class="list-group-item list-group-item-action text-danger d-flex gap-2" href="../index.html"><i class="bi bi-box-arrow-right"></i>Cerrar sesión</a></div></div></div></aside><div class="col-lg-9"><div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-4"><div><h1 class="mb-1">Reparación REP-2026-0142</h1><p class="text-secondary mb-0">Samsung Galaxy A54 · Recibido el 25/11/2026</p></div><span class="badge rounded-pill bg-warning-subtle text-warning-emphasis">Diagnóstico listo – requiere su aprobación</span></div>
+<div class="row g-4"><div class="col-xl-7"><div class="card "><div class="card-body p-4"><h2 class="h5">Diagnóstico del técnico</h2><p class="text-secondary">Pantalla AMOLED dañada y flex de display con desgaste. Se recomienda reemplazo completo del módulo de pantalla original.</p>
+<div class="d-grid gap-2 mb-3"><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Técnico</span><span class="fw-medium text-end">Brayton Granados</span></div><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Repuestos</span><span class="fw-medium text-end">Módulo de pantalla original</span></div><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Tiempo estimado</span><span class="fw-medium text-end">24–48 h después de aprobar</span></div><hr class="my-1"><div class="d-flex justify-content-between fw-bold fs-5 "><span>Costo total</span><span>₡48 000</span></div><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Adelanto requerido (50 %)</span><span class="fw-medium text-end">₡24 000</span></div><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Saldo al retirar</span><span class="fw-medium text-end">₡24 000</span></div></div>
+<div class="alert alert-primary d-flex gap-2 small mb-0" role="alert"><i class="bi bi-info-circle"></i><div>La reparación solo inicia cuando usted aprueba el diagnóstico y el costo. Si lo rechaza, registraremos la devolución del equipo sin costo de reparación.</div></div>
+<div class="d-flex flex-wrap gap-2 mt-3"><a href="../venta/checkout.html" class="btn btn-success flex-grow-1"><i class="bi bi-check2-circle"></i> Aprobar y pagar adelanto ₡24 000</a><button class="btn btn-outline-danger flex-grow-1" type="button" data-bs-toggle="modal" data-bs-target="#modalRechazo">Rechazar diagnóstico</button></div></div></div></div><div class="col-xl-5"><div class="card "><div class="card-body p-4"><h2 class="h5 mb-3">Estado</h2><div class="d-grid gap-3"><div class="timeline-item"><span class="paso hecho"><i class="bi bi-check"></i></span><div><div class="fw-semibold">Solicitud enviada</div><div class="small text-secondary">24/11/2026 4:12 p.m.</div></div></div><div class="timeline-item"><span class="paso hecho"><i class="bi bi-check"></i></span><div><div class="fw-semibold">Aceptada y recibida</div><div class="small text-secondary">25/11/2026 10:15 a.m.</div></div></div><div class="timeline-item"><span class="paso hecho"><i class="bi bi-check"></i></span><div><div class="fw-semibold">En diagnóstico</div><div class="small text-secondary">25/11/2026 2:30 p.m.</div></div></div><div class="timeline-item"><span class="paso activo">•</span><div><div class="fw-semibold">Esperando aprobación del cliente</div><div class="small text-secondary">Hoy</div></div></div><div class="timeline-item"><span class="paso "></span><div><div class="text-secondary">En reparación</div></div></div><div class="timeline-item"><span class="paso "></span><div><div class="text-secondary">Listo para entrega</div></div></div><div class="timeline-item"><span class="paso "></span><div><div class="text-secondary">Entregado</div></div></div></div><div class="mt-3"><div class="alert alert-success d-flex gap-2 small mb-0" role="alert"><i class="bi bi-envelope"></i><div>Le enviaremos un correo cuando su equipo esté listo para entrega.</div></div></div></div></div></div></div><div class="modal fade" id="modalRechazo" tabindex="-1" aria-labelledby="modalRechazoTitulo" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+<div class="modal-header"><h2 class="modal-title h5" id="modalRechazoTitulo">Rechazar diagnóstico</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+<div class="modal-body"><p>La reparación pasará a "Rechazado por el cliente" y no se iniciará el trabajo. Coordinaremos la devolución de su equipo.</p><div class="mb-3"><label class="form-label" for="f47">Motivo (opcional)</label><textarea class="form-control" rows="3" placeholder="" id="f47" name="f47"></textarea></div></div>
+<div class="modal-footer"><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Volver</button><a href="../cliente/historial.html" class="btn btn-danger">Confirmar rechazo</a></div></div></div></div></div></div></div>
+</main>
+<footer class="footer pt-5 pb-4 mt-auto">
+    <div class="container-xl">
+        <div class="row g-4">
+            <div class="col-lg-4"><a class="logo claro" href="../index.html"><span class="logo-icono">DT</span>Dr. Tech CR</a><p class="small mt-3 mb-0">Venta de electrónicos, reparación de celulares y equipos, y seguridad electrónica en Heredia, Costa Rica.</p></div>
+            <div class="col-6 col-lg-3"><h6>Contacto</h6><ul class="list-unstyled small d-grid gap-2 mb-0"><li><i class="bi bi-geo-alt"></i> Heredia, Costa Rica</li><li><i class="bi bi-whatsapp"></i> +506 8888-0000</li><li><i class="bi bi-envelope"></i> info@drtechcr.com</li></ul></div>
+            <div class="col-6 col-lg-3"><h6>Horario</h6><ul class="list-unstyled small d-grid gap-2 mb-0"><li>Lunes a viernes: 9:00 a.m. – 7:00 p.m.</li><li>Sábado: 9:00 a.m. – 5:00 p.m.</li><li>Domingo: cerrado</li></ul></div>
+            <div class="col-lg-2"><h6>Enlaces</h6><ul class="list-unstyled small d-grid gap-2 mb-0"><li><a href="../producto/catalogo.html">Catálogo</a></li><li><a href="../info/servicios.html">Servicios</a></li><li><a href="../reparacion/consulta.html">Consultar reparación</a></li><li><a href="../info/nosotros.html">Política de privacidad (Ley N.º 8968)</a></li></ul></div>
+        </div>
+        <hr class="border-secondary my-4">
+        <p class="small mb-0">© 2026 Dr. Tech CR · drtechcr.com · Montos en colones (₡) · Hora de Costa Rica</p>
+    </div>
+</footer>
+<!-- Chatbot con IA (CHAT-01 a CHAT-05) -->
+<button class="chat-fab" type="button" data-bs-toggle="offcanvas" data-bs-target="#chatbot" aria-controls="chatbot"><i class="bi bi-chat-dots-fill"></i> <span class="d-none d-sm-inline">¿Necesita ayuda? Chatee con nosotros</span></button>
+<div class="offcanvas offcanvas-end" tabindex="-1" id="chatbot" aria-labelledby="chatbotTitulo" style="--bs-offcanvas-width: 420px;">
+    <div class="offcanvas-header chat-header">
+        <div><h5 class="offcanvas-title mb-0" id="chatbotTitulo"><i class="bi bi-robot"></i> Asistente Dr. Tech CR</h5><small class="opacity-75">Responde sobre productos, servicios, precios y horarios</small></div>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column gap-3">
+        <div class="msg msg-bot">¡Hola! Soy el asistente virtual de Dr. Tech CR. ¿En qué le puedo ayudar?</div>
+        <div class="msg msg-yo">¿Cuánto cuesta cambiar la pantalla de un Samsung A54?</div>
+        <div class="msg msg-bot">El cambio de pantalla para celulares tiene un precio base desde ₡25 000 y toma entre 24 y 48 horas. El costo final se confirma tras el diagnóstico. ¿Desea <a href="../reparacion/solicitud.html">solicitar la reparación</a>?</div>
+        <div class="msg msg-yo">¿Venden consolas de videojuegos?</div>
+        <div class="msg msg-bot">No tengo información sobre ese producto en nuestro catálogo, así que prefiero no darle un dato incorrecto. Le recomiendo contactar a un empleado por WhatsApp al +506 8888-0000.</div>
+        <div class="d-flex flex-wrap gap-2"><button class="btn btn-sm btn-outline-primary">Horarios</button><button class="btn btn-sm btn-outline-primary">Ubicación</button><button class="btn btn-sm btn-outline-primary">Estado de mi reparación</button></div>
+        <div class="input-group mt-auto">
+            <input type="text" class="form-control" placeholder="Escriba su pregunta…" aria-label="Pregunta para el asistente">
+            <button class="btn btn-primary" type="button" aria-label="Enviar"><i class="bi bi-send"></i></button>
+        </div>
+    </div>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
