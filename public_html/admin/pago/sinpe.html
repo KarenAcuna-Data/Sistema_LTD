@@ -1,0 +1,63 @@
+<!--
+    Dr. Tech CR - Capa de presentación
+    Pantalla: Pagos SINPE pendientes (rol: Empleado/Técnico)
+    Requerimientos: PAG-02, PAG-03, PAG-04
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pagos SINPE pendientes | Dr. Tech CR</title>
+    <!-- Bootstrap 5.3 y Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Estilos de Dr. Tech CR -->
+    <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+<div class="d-lg-flex">
+    <!-- Menú lateral: visible en computadora, desplegable en tableta y celular -->
+    <aside class="offcanvas-lg offcanvas-start admin-sidebar flex-shrink-0" tabindex="-1" id="menuAdmin" aria-labelledby="menuAdminTitulo">
+        <div class="offcanvas-header"><span id="menuAdminTitulo"><a class="logo claro" href="../../index.html"><span class="logo-icono">DT</span>Dr. Tech CR</a></span><button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" data-bs-target="#menuAdmin" aria-label="Cerrar"></button></div>
+        <div class="offcanvas-body d-flex flex-column p-3">
+            <div class="d-none d-lg-block mb-2"><a class="logo claro" href="../../index.html"><span class="logo-icono">DT</span>Dr. Tech CR</a></div>
+            <div class="seccion">EMPLEADO / TÉCNICO</div>
+            <ul class="nav flex-column gap-1"><li class="nav-item"><a class="nav-link" href="../../admin/venta/pos.html"><i class="bi bi-cash-register"></i>Venta presencial</a></li><li class="nav-item"><a class="nav-link active" href="../../admin/pago/sinpe.html" aria-current=page><i class="bi bi-phone"></i>Pagos SINPE</a></li><li class="nav-item"><a class="nav-link" href="../../admin/reparacion/tablero.html"><i class="bi bi-tools"></i>Reparaciones</a></li><li class="nav-item"><a class="nav-link" href="../../admin/cliente/lista.html"><i class="bi bi-people"></i>Clientes</a></li></ul>
+            <ul class="nav flex-column mt-4"><li class="nav-item"><a class="nav-link" href="../../auth/login.html"><i class="bi bi-box-arrow-left"></i>Cerrar sesión</a></li></ul>
+        </div>
+    </aside>
+    <div class="flex-grow-1 min-vw-0" style="min-width:0">
+        <header class="admin-topbar px-3 px-lg-4 py-2 d-flex align-items-center gap-3 sticky-top">
+            <button class="btn btn-outline-secondary d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuAdmin" aria-controls="menuAdmin" aria-label="Abrir menú"><i class="bi bi-list"></i> Menú</button>
+            <div class="d-none d-md-block flex-grow-1" style="max-width:380px" role="search"><input class="form-control" type="search" placeholder="Buscar en el sistema…" aria-label="Buscar"></div>
+            <div class="ms-auto d-flex align-items-center gap-3">
+                <span class="badge rounded-pill bg-violet-subtle">Rol: Empleado/Técnico</span>
+                <a href="../../admin/pago/sinpe.html" class="text-reset position-relative" aria-label="Notificaciones"><i class="bi bi-bell fs-5"></i><span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span></a>
+                <span class="avatar">BG</span>
+                <div class="d-none d-sm-block lh-sm"><div class="fw-semibold small">Brayton Granados</div><div class="text-secondary small">Empleado/Técnico</div></div>
+            </div>
+        </header>
+        <main class="p-3 p-lg-4">
+            <div class="d-flex flex-wrap justify-content-between align-items-start gap-3 mb-4">
+                <div><h1 class="h2 mb-1">Pagos SINPE Móvil pendientes</h1><p class="text-secondary mb-0">Verifique cada comprobante contra el estado de cuenta antes de confirmar. No hay conexión automática con el banco.</p></div>
+                <div class="d-flex flex-wrap gap-2"></div>
+            </div>
+<ul class="nav nav-pills gap-2 mb-3"><li class="nav-item"><a class="nav-link active" href="#">Pendientes (3)</a></li><li class="nav-item"><a class="nav-link" href="#">Confirmados hoy (5)</a></li><li class="nav-item"><a class="nav-link" href="#">Rechazados (1)</a></li></ul>
+<div class="d-grid gap-3 mb-3"><div class="card "><div class="card-body p-3"><div class="row g-3 align-items-center"><div class="col-md-3 col-lg-2"><div class="img-ph " style="height:150px"><i class="bi bi-receipt"></i><span>Comprobante</span></div></div><div class="col">
+<div class="d-flex flex-wrap justify-content-between gap-2 mb-2"><h2 class="h5 mb-0">DT-2026-00185</h2><span class="badge rounded-pill bg-success-subtle text-success-emphasis">Reserva vence en 23 h 40 min</span></div>
+<div class="d-grid gap-1 mb-3"><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Cliente</span><span class="fw-medium text-end">María Rodríguez</span></div><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Monto esperado</span><span class="fw-medium text-end">₡12 900</span></div><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">N.º de comprobante</span><span class="fw-medium text-end">202612010001234</span></div><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Enviado</span><span class="fw-medium text-end">01/12/2026 10:50 a.m.</span></div></div>
+<div class="d-flex flex-wrap gap-2"><button class="btn btn-success btn-sm" type="button"><i class="bi bi-check2"></i> Confirmar pago</button><button class="btn btn-outline-danger btn-sm" type="button"><i class="bi bi-x"></i> Rechazar</button><a href="#" class="btn btn-link btn-sm">Ver comprobante</a></div></div></div></div></div><div class="card "><div class="card-body p-3"><div class="row g-3 align-items-center"><div class="col-md-3 col-lg-2"><div class="img-ph " style="height:150px"><i class="bi bi-receipt"></i><span>Comprobante</span></div></div><div class="col">
+<div class="d-flex flex-wrap justify-content-between gap-2 mb-2"><h2 class="h5 mb-0">DT-2026-00181</h2><span class="badge rounded-pill bg-warning-subtle text-warning-emphasis">Reserva vence en 6 h 12 min</span></div>
+<div class="d-grid gap-1 mb-3"><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Cliente</span><span class="fw-medium text-end">Laura Méndez</span></div><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Monto esperado</span><span class="fw-medium text-end">₡44 400</span></div><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">N.º de comprobante</span><span class="fw-medium text-end">202611300009876</span></div><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Enviado</span><span class="fw-medium text-end">01/12/2026 10:50 a.m.</span></div></div>
+<div class="d-flex flex-wrap gap-2"><button class="btn btn-success btn-sm" type="button"><i class="bi bi-check2"></i> Confirmar pago</button><button class="btn btn-outline-danger btn-sm" type="button"><i class="bi bi-x"></i> Rechazar</button><a href="#" class="btn btn-link btn-sm">Ver comprobante</a></div></div></div></div></div><div class="card "><div class="card-body p-3"><div class="row g-3 align-items-center"><div class="col-md-3 col-lg-2"><div class="img-ph " style="height:150px"><i class="bi bi-receipt"></i><span>Comprobante</span></div></div><div class="col">
+<div class="d-flex flex-wrap justify-content-between gap-2 mb-2"><h2 class="h5 mb-0">DT-2026-00179</h2><span class="badge rounded-pill bg-danger-subtle text-danger-emphasis">Reserva vence en 45 min</span></div>
+<div class="d-grid gap-1 mb-3"><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Cliente</span><span class="fw-medium text-end">Pedro Castro</span></div><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Monto esperado</span><span class="fw-medium text-end">₡7 500</span></div><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">N.º de comprobante</span><span class="fw-medium text-end">202611300004421</span></div><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Enviado</span><span class="fw-medium text-end">01/12/2026 10:50 a.m.</span></div></div>
+<div class="d-flex flex-wrap gap-2"><button class="btn btn-success btn-sm" type="button"><i class="bi bi-check2"></i> Confirmar pago</button><button class="btn btn-outline-danger btn-sm" type="button"><i class="bi bi-x"></i> Rechazar</button><a href="#" class="btn btn-link btn-sm">Ver comprobante</a></div></div></div></div></div></div>
+<div class="alert alert-primary d-flex gap-2 small mb-0" role="alert"><i class="bi bi-info-circle"></i><div>Al confirmar, la reserva se convierte en venta, se descuenta el stock y se envía el recibo al cliente. Si se rechaza o vence el plazo de 24 horas, el pedido se cancela y las unidades vuelven a estar disponibles.</div></div>
+        </main>
+    </div>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

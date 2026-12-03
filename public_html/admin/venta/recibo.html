@@ -1,0 +1,56 @@
+<!--
+    Dr. Tech CR - Capa de presentación
+    Pantalla: Recibo de venta (rol: Administrador)
+    Requerimientos: CV-04
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Recibo de venta | Dr. Tech CR</title>
+    <!-- Bootstrap 5.3 y Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Estilos de Dr. Tech CR -->
+    <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+<div class="d-lg-flex">
+    <!-- Menú lateral: visible en computadora, desplegable en tableta y celular -->
+    <aside class="offcanvas-lg offcanvas-start admin-sidebar flex-shrink-0" tabindex="-1" id="menuAdmin" aria-labelledby="menuAdminTitulo">
+        <div class="offcanvas-header"><span id="menuAdminTitulo"><a class="logo claro" href="../../index.html"><span class="logo-icono">DT</span>Dr. Tech CR</a></span><button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" data-bs-target="#menuAdmin" aria-label="Cerrar"></button></div>
+        <div class="offcanvas-body d-flex flex-column p-3">
+            <div class="d-none d-lg-block mb-2"><a class="logo claro" href="../../index.html"><span class="logo-icono">DT</span>Dr. Tech CR</a></div>
+            <div class="seccion">ADMINISTRACIÓN</div>
+            <ul class="nav flex-column gap-1"><li class="nav-item"><a class="nav-link" href="../../admin/panel.html"><i class="bi bi-speedometer2"></i>Panel de control</a></li><li class="nav-item"><a class="nav-link" href="../../admin/venta/pos.html"><i class="bi bi-cash-register"></i>Venta presencial</a></li><li class="nav-item"><a class="nav-link active" href="../../admin/venta/historial.html" aria-current=page><i class="bi bi-receipt"></i>Historial de ventas</a></li><li class="nav-item"><a class="nav-link" href="../../admin/pago/sinpe.html"><i class="bi bi-phone"></i>Pagos SINPE</a></li><li class="nav-item"><a class="nav-link" href="../../admin/reparacion/tablero.html"><i class="bi bi-tools"></i>Reparaciones</a></li><li class="nav-item"><a class="nav-link" href="../../admin/producto/lista.html"><i class="bi bi-box-seam"></i>Productos</a></li><li class="nav-item"><a class="nav-link" href="../../admin/categoria/lista.html"><i class="bi bi-tags"></i>Categorías y servicios</a></li><li class="nav-item"><a class="nav-link" href="../../admin/inventario/lista.html"><i class="bi bi-boxes"></i>Inventario</a></li><li class="nav-item"><a class="nav-link" href="../../admin/compra/lista.html"><i class="bi bi-truck"></i>Compras a proveedores</a></li><li class="nav-item"><a class="nav-link" href="../../admin/cliente/lista.html"><i class="bi bi-people"></i>Clientes</a></li><li class="nav-item"><a class="nav-link" href="../../admin/caja/cierre.html"><i class="bi bi-calculator"></i>Cierre de caja</a></li><li class="nav-item"><a class="nav-link" href="../../admin/usuario/lista.html"><i class="bi bi-person-badge"></i>Usuarios y empleados</a></li><li class="nav-item"><a class="nav-link" href="../../admin/blog/lista.html"><i class="bi bi-newspaper"></i>Blog</a></li><li class="nav-item"><a class="nav-link" href="../../admin/bitacora/lista.html"><i class="bi bi-journal-text"></i>Bitácora</a></li></ul>
+            <ul class="nav flex-column mt-4"><li class="nav-item"><a class="nav-link" href="../../auth/login.html"><i class="bi bi-box-arrow-left"></i>Cerrar sesión</a></li></ul>
+        </div>
+    </aside>
+    <div class="flex-grow-1 min-vw-0" style="min-width:0">
+        <header class="admin-topbar px-3 px-lg-4 py-2 d-flex align-items-center gap-3 sticky-top">
+            <button class="btn btn-outline-secondary d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuAdmin" aria-controls="menuAdmin" aria-label="Abrir menú"><i class="bi bi-list"></i> Menú</button>
+            <div class="d-none d-md-block flex-grow-1" style="max-width:380px" role="search"><input class="form-control" type="search" placeholder="Buscar en el sistema…" aria-label="Buscar"></div>
+            <div class="ms-auto d-flex align-items-center gap-3">
+                <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis">Rol: Administrador</span>
+                <a href="../../admin/venta/historial.html" class="text-reset position-relative" aria-label="Notificaciones"><i class="bi bi-bell fs-5"></i><span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span></a>
+                <span class="avatar">AG</span>
+                <div class="d-none d-sm-block lh-sm"><div class="fw-semibold small">Andrés Gómez</div><div class="text-secondary small">Administrador</div></div>
+            </div>
+        </header>
+        <main class="p-3 p-lg-4">
+            <div class="d-flex flex-wrap justify-content-between align-items-start gap-3 mb-4">
+                <div><h1 class="h2 mb-1">Recibo DT-2026-00186</h1><p class="text-secondary mb-0">Venta registrada correctamente</p></div>
+                <div class="d-flex flex-wrap gap-2"><a href="../../admin/venta/recibo.html" class="btn btn-primary btn-sm"><i class="bi bi-download"></i> Descargar PDF</a><a href="../../admin/venta/pos.html" class="btn btn-outline-primary btn-sm">Nueva venta</a></div>
+            </div>
+<div class="mx-auto" style="max-width:760px"><div class="card shadow-sm"><div class="card-body p-4 p-lg-5"><div class="d-flex justify-content-between align-items-start mb-4"><div><a class="logo" href="../../index.html"><span class="logo-icono">DT</span>Dr. Tech CR</a><div class="small text-secondary mt-2">Heredia, Costa Rica · +506 8888-0000<br>info@drtechcr.com</div></div><div class="text-end"><div class="fw-bold fs-5">Recibo digital</div><div class="small text-secondary">N.º DT-2026-00186<br>01/12/2026 11:05 a.m.</div></div></div>
+<div class="d-grid gap-1 mb-3"><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Cliente</span><span class="fw-medium text-end">Consumidor final</span></div><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Atendido por</span><span class="fw-medium text-end">Brayton Granados</span></div><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Método de pago</span><span class="fw-medium text-end">Efectivo</span></div></div>
+<div class="tabla-card"><div class="table-responsive"><table class="table align-middle"><thead><tr><th scope="col">Producto</th><th scope="col">Cant.</th><th scope="col">Precio unit.</th><th scope="col">Subtotal</th></tr></thead><tbody><tr><td>Audífonos inalámbricos Pro</td><td>1</td><td>₡34 500</td><td>₡34 500</td></tr><tr><td>Cargador USB-C 25W</td><td>2</td><td>₡12 900</td><td>₡25 800</td></tr></tbody></table></div></div>
+<div class="d-grid gap-1 mt-3 ms-auto" style="max-width:320px"><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Subtotal</span><span class="fw-medium text-end">₡53 363</span></div><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">IVA (13 %)</span><span class="fw-medium text-end">₡6 937</span></div><div class="d-flex justify-content-between fw-bold fs-5 "><span>Total</span><span>₡60 300</span></div><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Recibido</span><span class="fw-medium text-end">₡70 000</span></div><div class="d-flex justify-content-between gap-3 "><span class="text-secondary">Vuelto</span><span class="fw-medium text-end">₡9 700</span></div></div>
+<p class="small text-secondary text-center mt-4 mb-0">Gracias por su compra. Garantía según política de la tienda.</p></div></div></div>
+        </main>
+    </div>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

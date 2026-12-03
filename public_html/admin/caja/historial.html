@@ -1,0 +1,52 @@
+<!--
+    Dr. Tech CR - Capa de presentación
+    Pantalla: Historial de cierres (rol: Administrador)
+    Requerimientos: CAJ-02
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Historial de cierres | Dr. Tech CR</title>
+    <!-- Bootstrap 5.3 y Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Estilos de Dr. Tech CR -->
+    <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+<div class="d-lg-flex">
+    <!-- Menú lateral: visible en computadora, desplegable en tableta y celular -->
+    <aside class="offcanvas-lg offcanvas-start admin-sidebar flex-shrink-0" tabindex="-1" id="menuAdmin" aria-labelledby="menuAdminTitulo">
+        <div class="offcanvas-header"><span id="menuAdminTitulo"><a class="logo claro" href="../../index.html"><span class="logo-icono">DT</span>Dr. Tech CR</a></span><button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" data-bs-target="#menuAdmin" aria-label="Cerrar"></button></div>
+        <div class="offcanvas-body d-flex flex-column p-3">
+            <div class="d-none d-lg-block mb-2"><a class="logo claro" href="../../index.html"><span class="logo-icono">DT</span>Dr. Tech CR</a></div>
+            <div class="seccion">ADMINISTRACIÓN</div>
+            <ul class="nav flex-column gap-1"><li class="nav-item"><a class="nav-link" href="../../admin/panel.html"><i class="bi bi-speedometer2"></i>Panel de control</a></li><li class="nav-item"><a class="nav-link" href="../../admin/venta/pos.html"><i class="bi bi-cash-register"></i>Venta presencial</a></li><li class="nav-item"><a class="nav-link" href="../../admin/venta/historial.html"><i class="bi bi-receipt"></i>Historial de ventas</a></li><li class="nav-item"><a class="nav-link" href="../../admin/pago/sinpe.html"><i class="bi bi-phone"></i>Pagos SINPE</a></li><li class="nav-item"><a class="nav-link" href="../../admin/reparacion/tablero.html"><i class="bi bi-tools"></i>Reparaciones</a></li><li class="nav-item"><a class="nav-link" href="../../admin/producto/lista.html"><i class="bi bi-box-seam"></i>Productos</a></li><li class="nav-item"><a class="nav-link" href="../../admin/categoria/lista.html"><i class="bi bi-tags"></i>Categorías y servicios</a></li><li class="nav-item"><a class="nav-link" href="../../admin/inventario/lista.html"><i class="bi bi-boxes"></i>Inventario</a></li><li class="nav-item"><a class="nav-link" href="../../admin/compra/lista.html"><i class="bi bi-truck"></i>Compras a proveedores</a></li><li class="nav-item"><a class="nav-link" href="../../admin/cliente/lista.html"><i class="bi bi-people"></i>Clientes</a></li><li class="nav-item"><a class="nav-link active" href="../../admin/caja/cierre.html" aria-current=page><i class="bi bi-calculator"></i>Cierre de caja</a></li><li class="nav-item"><a class="nav-link" href="../../admin/usuario/lista.html"><i class="bi bi-person-badge"></i>Usuarios y empleados</a></li><li class="nav-item"><a class="nav-link" href="../../admin/blog/lista.html"><i class="bi bi-newspaper"></i>Blog</a></li><li class="nav-item"><a class="nav-link" href="../../admin/bitacora/lista.html"><i class="bi bi-journal-text"></i>Bitácora</a></li></ul>
+            <ul class="nav flex-column mt-4"><li class="nav-item"><a class="nav-link" href="../../auth/login.html"><i class="bi bi-box-arrow-left"></i>Cerrar sesión</a></li></ul>
+        </div>
+    </aside>
+    <div class="flex-grow-1 min-vw-0" style="min-width:0">
+        <header class="admin-topbar px-3 px-lg-4 py-2 d-flex align-items-center gap-3 sticky-top">
+            <button class="btn btn-outline-secondary d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuAdmin" aria-controls="menuAdmin" aria-label="Abrir menú"><i class="bi bi-list"></i> Menú</button>
+            <div class="d-none d-md-block flex-grow-1" style="max-width:380px" role="search"><input class="form-control" type="search" placeholder="Buscar en el sistema…" aria-label="Buscar"></div>
+            <div class="ms-auto d-flex align-items-center gap-3">
+                <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis">Rol: Administrador</span>
+                <a href="../../admin/venta/historial.html" class="text-reset position-relative" aria-label="Notificaciones"><i class="bi bi-bell fs-5"></i><span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span></a>
+                <span class="avatar">AG</span>
+                <div class="d-none d-sm-block lh-sm"><div class="fw-semibold small">Andrés Gómez</div><div class="text-secondary small">Administrador</div></div>
+            </div>
+        </header>
+        <main class="p-3 p-lg-4">
+            <div class="d-flex flex-wrap justify-content-between align-items-start gap-3 mb-4">
+                <div><h1 class="h2 mb-1">Historial de cierres de caja</h1><p class="text-secondary mb-0">Consulta por fecha</p></div>
+                <div class="d-flex flex-wrap gap-2"><a href="../../admin/caja/cierre.html" class="btn btn-outline-primary btn-sm"><i class="bi bi-arrow-left"></i> Volver al cierre</a></div>
+            </div>
+<div class="card "><div class="card-body p-3"><form class="row g-3 align-items-end"><div class="col-sm-6 col-lg"><label class="form-label" for="f103">Desde</label><input type="date" class="form-control" placeholder="" value="2026-11-01" id="f103" name="f103"></div><div class="col-sm-6 col-lg"><label class="form-label" for="f104">Hasta</label><input type="date" class="form-control" placeholder="" value="2026-12-01" id="f104" name="f104"></div><div class="col-auto"><button class="btn btn-primary" type="button">Filtrar</button></div></form></div></div><div class="mt-3"><div class="tabla-card"><div class="table-responsive"><table class="table align-middle"><thead><tr><th scope="col">Fecha</th><th scope="col">Ventas</th><th scope="col">Efectivo esperado</th><th scope="col">Efectivo contado</th><th scope="col">Diferencia</th><th scope="col">Justificación</th><th scope="col">Responsable</th></tr></thead><tbody><tr><td>30/11/2026</td><td>₡612 400</td><td>₡301 000</td><td>₡301 000</td><td><span class="badge rounded-pill bg-success-subtle text-success-emphasis">₡0</span></td><td>—</td><td>A. Gómez</td></tr><tr><td>29/11/2026</td><td>₡544 900</td><td>₡264 200</td><td>₡265 200</td><td><span class="badge rounded-pill bg-warning-subtle text-warning-emphasis">+₡1 000</span></td><td>Cliente no esperó el vuelto</td><td>A. Gómez</td></tr><tr><td>28/11/2026</td><td>₡498 300</td><td>₡240 100</td><td>₡240 100</td><td><span class="badge rounded-pill bg-success-subtle text-success-emphasis">₡0</span></td><td>—</td><td>A. Gómez</td></tr><tr><td>27/11/2026</td><td>₡451 000</td><td>₡228 500</td><td>₡228 000</td><td><span class="badge rounded-pill bg-danger-subtle text-danger-emphasis">−₡500</span></td><td>Error en vuelto</td><td>A. Gómez</td></tr></tbody></table></div></div></div><div class="mt-3"><div class="alert alert-primary d-flex gap-2 small mb-0" role="alert"><i class="bi bi-lock"></i><div>Solo el administrador puede consultar los cierres de caja.</div></div></div>
+        </main>
+    </div>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
